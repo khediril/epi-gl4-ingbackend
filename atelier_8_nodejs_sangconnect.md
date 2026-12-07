@@ -884,15 +884,6 @@ Dans les routes d'authentification :
  *         description: Identifiants incorrects.
  */
 ```
-
-**Attention :**
-
-Dans l'atelier 9, SangConnect utilise également des refresh tokens et des cookies sécurisés.
-
-Si votre endpoint de connexion place le refresh token dans un cookie `HttpOnly`, documentez aussi la réponse correspondante avec un en-tête `Set-Cookie`. Ne documentez pas un refresh token dans le corps JSON s'il n'est pas réellement retourné par votre application.
-
----
-
 ## 12. Documenter les réponses et les erreurs
 
 Une documentation professionnelle doit décrire les erreurs que le client peut rencontrer.
