@@ -689,7 +689,7 @@ Exemple d'annotation :
 
 ## 10. Documenter l'authentification JWT
 
-Dans l'atelier 8, nous avons mis en place l'authentification avec JWT.
+Dans l'atelier 7, nous avons mis en place l'authentification avec JWT.
 
 Un utilisateur authentifié peut accéder à certaines routes protégées.
 
